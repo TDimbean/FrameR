@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+id = "framer"
+version = "0.1.0"
+name = "FrameR"
+tagline = "Render clean character reference views"
+maintainer = "TDimbean"
+type = "add-on"
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Render", "Camera"]
+
+[permissions]
+files = "Save PNG references and a JSON manifest to the chosen folder"
+
+[build]
+paths = ["__init__.py", "subject.py", "framing.py", "scene_setup.py", "export.py", "render.py", "ui.py"]
+
